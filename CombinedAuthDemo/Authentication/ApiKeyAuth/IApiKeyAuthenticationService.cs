@@ -1,4 +1,4 @@
-﻿namespace CombinedAuthDemo;
+﻿namespace CombinedAuthDemo.Authentication.ApiKeyAuth;
 
 public interface IApiKeyAuthenticationService
 {

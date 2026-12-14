@@ -1,5 +1,4 @@
 ﻿using System.Security.Cryptography.X509Certificates;
-using CertAuthDemo.Interfaces;
 using CertAuthDemo.Models;
 
 namespace CertAuthDemo.Services;

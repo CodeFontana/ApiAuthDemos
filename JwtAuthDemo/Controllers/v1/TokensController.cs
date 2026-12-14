@@ -1,5 +1,5 @@
-﻿using JwtAuthDemo.Interfaces;
-using JwtAuthDemo.Models;
+﻿using JwtAuthDemo.Models;
+using JwtAuthDemo.Services;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.RateLimiting;

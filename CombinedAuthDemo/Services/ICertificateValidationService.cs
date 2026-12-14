@@ -1,6 +1,6 @@
 ﻿using System.Security.Cryptography.X509Certificates;
 
-namespace CombinedAuthDemo.Interfaces;
+namespace CombinedAuthDemo.Services;
 
 public interface ICertificateValidationService
 {

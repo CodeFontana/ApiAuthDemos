@@ -2,7 +2,6 @@ using System.Net.Mime;
 using System.Security.Claims;
 using System.Text.Json.Serialization;
 using System.Threading.RateLimiting;
-using CertAuthDemo.Interfaces;
 using CertAuthDemo.Services;
 using Microsoft.AspNetCore.Authentication.Certificate;
 using Microsoft.AspNetCore.HttpOverrides;

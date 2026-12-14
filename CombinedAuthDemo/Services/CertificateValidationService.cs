@@ -1,5 +1,4 @@
 ﻿using System.Security.Cryptography.X509Certificates;
-using CombinedAuthDemo.Interfaces;
 using CombinedAuthDemo.Models;
 
 namespace CombinedAuthDemo.Services;

@@ -1,4 +1,4 @@
-﻿namespace CombinedAuthDemo.Interfaces;
+﻿namespace JwtAuthDemo.Services;
 
 public interface ITokenService
 {

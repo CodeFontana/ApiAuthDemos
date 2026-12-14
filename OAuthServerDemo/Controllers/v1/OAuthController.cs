@@ -2,8 +2,8 @@ using System.Net.Mime;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.RateLimiting;
-using OAuthServerDemo.Interfaces;
 using OAuthServerDemo.Models;
+using OAuthServerDemo.Services;
 
 namespace OAuthServerDemo.Controllers.v1;
 

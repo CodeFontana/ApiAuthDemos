@@ -7,7 +7,6 @@ using Microsoft.AspNetCore.OpenApi;
 using Microsoft.AspNetCore.RateLimiting;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi;
-using OAuthServerDemo.Interfaces;
 using OAuthServerDemo.Services;
 
 WebApplicationBuilder builder = WebApplication.CreateBuilder(args);

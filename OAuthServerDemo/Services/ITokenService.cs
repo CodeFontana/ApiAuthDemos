@@ -1,4 +1,4 @@
-namespace OAuthServerDemo.Interfaces;
+namespace OAuthServerDemo.Services;
 
 public interface ITokenService
 {

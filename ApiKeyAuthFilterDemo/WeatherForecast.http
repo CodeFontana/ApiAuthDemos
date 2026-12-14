@@ -1,0 +1,3 @@
+### GET WeatherForcasts
+GET https://localhost:7164/api/v1/WeatherForecast
+X-API-KEY: 56D24D65A7CD4245B4F6C069E71B6681

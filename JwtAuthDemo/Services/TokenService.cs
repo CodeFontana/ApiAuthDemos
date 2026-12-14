@@ -1,7 +1,6 @@
 ﻿using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Text;
-using JwtAuthDemo.Interfaces;
 using Microsoft.IdentityModel.Tokens;
 
 namespace JwtAuthDemo.Services;

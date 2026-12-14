@@ -1,5 +1,5 @@
-﻿using CombinedAuthDemo.Interfaces;
-using CombinedAuthDemo.Models;
+﻿using CombinedAuthDemo.Models;
+using CombinedAuthDemo.Services;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 

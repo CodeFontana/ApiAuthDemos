@@ -2,7 +2,6 @@ using System.Net.Mime;
 using System.Text;
 using System.Text.Json.Serialization;
 using System.Threading.RateLimiting;
-using JwtAuthDemo.Interfaces;
 using JwtAuthDemo.Services;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.OpenApi;
